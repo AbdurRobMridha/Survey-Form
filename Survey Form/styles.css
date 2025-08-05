@@ -1,0 +1,75 @@
+body {
+  background: #f5f7fa;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+  max-width: 720px;
+  margin: 50px auto;
+  background: white;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+#description {
+  text-align: center;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+fieldset {
+  margin-bottom: 20px;
+}
+
+label {
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+.form-control, .form-select {
+  margin-bottom: 15px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px 0 0;
+  color: #999;
+  font-size: 14px;
+}
+
+/* Addon section: Portfolio & Badges */
+.extra-info {
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.extra-info h3 {
+  margin-top: 10px;
+  color: #2a2a2a;
+}
+
+.extra-info ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.extra-info ul li {
+  padding: 5px 0;
+}
+
+.extra-info ul li a {
+  color: #0d6efd;
+  text-decoration: none;
+}
+
+.extra-info ul li a:hover {
+  text-decoration: underline;
+}
